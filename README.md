@@ -8,8 +8,20 @@ Run controlled A/B tests: same model (Claude Code), same tasks, different skills
 
 ## Install
 
+### Option A: Plugin (recommended)
+
+```
+/plugin marketplace add qhuang20/skill-picker
+/plugin install skill-picker@skill-picker
+```
+
+### Option B: Manual (single skill, no plugin overhead)
+
 ```bash
-/plugin install qhuang20/skill-picker
+git clone https://github.com/qhuang20/skill-picker.git /tmp/skill-picker
+mkdir -p ~/.claude/skills/skill-picker
+cp /tmp/skill-picker/skills/skill-picker/SKILL.md ~/.claude/skills/skill-picker/
+rm -rf /tmp/skill-picker
 ```
 
 ## Usage
