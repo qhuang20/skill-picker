@@ -1,0 +1,8 @@
+{
+  "name": "skill-picker",
+  "description": "Compare AI coding skills head-to-head to find which one works best for your task",
+  "version": "1.0.0",
+  "author": {
+    "name": "Danny Huang"
+  }
+}
