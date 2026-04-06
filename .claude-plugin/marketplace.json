@@ -1,0 +1,14 @@
+{
+  "name": "skill-picker",
+  "owner": {
+    "name": "Qichen Huang"
+  },
+  "plugins": [
+    {
+      "name": "skill-picker",
+      "source": "./",
+      "description": "Compare AI coding skills head-to-head to find which one works best for your task",
+      "version": "1.0.0"
+    }
+  ]
+}
